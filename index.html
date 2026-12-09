@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOSSÉ Matcha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">MOSSÉ</div>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <ul id="nav-menu">
+        <li><a href="#hero">品牌標語</a></li>
+        <li><a href="#about">關於我們</a></li>
+        <li><a href="#menu">菜單與價格</a></li>
+        <li><a href="#space-events">空間與活動</a></li>
+        <li><a href="#location-hours">交通與營業時間</a></li>
+        <li><a href="#faq">常見問題</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 一、品牌標語 -->
+    <section id="hero">
+      <div class="hero-image-wrapper">
+        <img src="images/hero.jpg" alt="MOSSÉ Matcha Hero Image">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <span class="tagline-badge">MOSSÉ MATCHA</span>
+        <h1>Find your own little corner in the aroma of matcha.</h1>
+      </div>
+    </section>
+
+    <!-- 二、關於我們 -->
+    <section id="about">
+      <span class="section-tag">ABOUT US</span>
+      <h2>二、關於我們</h2>
+      <p class="brand-story"><strong>品牌故事：</strong>Founded in 2026 by a young entrepreneur, MOSSÉ Matcha was created to bring a little calm into the busy lives of students and young people. Inspired by moss and nature, our name reflects our wish to create a peaceful space where everyone can slow down, relax, and recharge. We focus on carefully prepared matcha drinks, student-friendly prices, and ingredients sourced from local suppliers. We also aim to reduce unnecessary packaging through more eco-friendly choices, making every visit a refreshing moment of comfort in the middle of everyday life.</p>
+      
+      <div class="commitments-card">
+        <h3>特色與堅持</h3>
+        <ul>
+          <li>咖啡豆向台灣在地烘豆師採購</li>
+          <li>甜點使用在地小農的雞蛋與水果</li>
+          <li>鼓勵顧客外帶自備杯，自備杯折抵 10 元</li>
+        </ul>
+      </div>
+
+      <div class="photo-grid">
+        <div class="photo-card">
+          <img src="images/about-1.jpg" alt="Cozy indoor seating area">
+          <p class="photo-caption">舒適沉靜的內用環境</p>
+        </div>
+        <div class="photo-card">
+          <img src="images/about-2.jpg" alt="Local fresh ingredients">
+          <p class="photo-caption">嚴選在地小農食材與烘豆師咖啡</p>
+        </div>
+        <div class="photo-card">
+          <img src="images/about-3.jpg" alt="Reusable takeaway cup discount">
+          <p class="photo-caption">外帶自備杯折抵 10 元</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 三、菜單與價格 -->
+    <section id="menu">
+      <span class="section-tag">OUR MENU</span>
+      <h2>三、菜單與價格</h2>
+      <div class="menu-items">
+        <article class="menu-item">
+          <div class="menu-img-container">
+            <img src="images/classic-matcha-latte.jpg" alt="Classic Matcha Latte">
+          </div>
+          <div class="menu-details">
+            <div class="menu-header">
+              <h3>Classic Matcha Latte</h3>
+              <span class="price-badge">NT$130</span>
+            </div>
+            <p>Smooth matcha blended with milk; available iced or hot.</p>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <div class="menu-img-container">
+            <img src="images/strawberry-matcha-latte.jpg" alt="Strawberry Matcha Latte">
+          </div>
+          <div class="menu-details">
+            <div class="menu-header">
+              <h3>Strawberry Matcha Latte</h3>
+              <span class="price-badge">NT$160</span>
+            </div>
+            <p>Matcha with strawberry flavor and milk; a refreshing seasonal-style favorite.</p>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <div class="menu-img-container">
+            <img src="images/matcha-oat-latte.jpg" alt="Matcha Oat Latte">
+          </div>
+          <div class="menu-details">
+            <div class="menu-header">
+              <h3>Matcha Oat Latte</h3>
+              <span class="price-badge">NT$150</span>
+            </div>
+            <p>Matcha with oat milk; suitable for customers seeking a plant-based milk option.</p>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <div class="menu-img-container">
+            <img src="images/matcha-americano.jpg" alt="Matcha Americano">
+          </div>
+          <div class="menu-details">
+            <div class="menu-header">
+              <h3>Matcha Americano</h3>
+              <span class="price-badge">NT$120</span>
+            </div>
+            <p>Matcha combined with water for a lighter taste; available iced or hot.</p>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <div class="menu-img-container">
+            <img src="images/seasonal-matcha-special.jpg" alt="Seasonal Matcha Special">
+          </div>
+          <div class="menu-details">
+            <div class="menu-header">
+              <h3>Seasonal Matcha Special</h3>
+              <span class="price-badge">NT$160</span>
+            </div>
+            <p>Rotating seasonal drinks featuring ingredients and flavors inspired by the season; specific flavors TBC.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 四、空間與活動 -->
+    <section id="space-events">
+      <span class="section-tag">SPACE & EVENTS</span>
+      <h2>四、空間與活動</h2>
+      
+      <div class="space-rules-card">
+        <h3>空間特色與規範</h3>
+        <ul>
+          <li><strong>Seating:</strong> 20 indoor seats; 12 outdoor seats in a shaded tree area.</li>
+          <li><strong>Facilities:</strong> Power outlets and free Wi-Fi available for dine-in customers.</li>
+          <li><strong>Pet Policy:</strong> Pets are allowed in the outdoor seating area only; pets are not permitted indoors.</li>
+          <li><strong>Dining Time Limits:</strong> No time limit on weekdays; a maximum of 2 hours per group on Saturdays and Sundays.</li>
+          <li><strong>Other Rules:</strong> TBC.</li>
+        </ul>
+      </div>
+
+      <div class="photo-grid">
+        <div class="photo-card">
+          <img src="images/indoor-seating.jpg" alt="Indoor seating area with outlets">
+          <p class="photo-caption">室內插座與免費 Wi-Fi 空間</p>
+        </div>
+        <div class="photo-card">
+          <img src="images/outdoor-seating.jpg" alt="Outdoor shaded seating under trees">
+          <p class="photo-caption">戶外樹蔭寵物友善座位區</p>
+        </div>
+      </div>
+
+      <h3>定期活動</h3>
+      <div class="events-container">
+        <article class="event-card">
+          <img src="images/coffee-workshop.jpg" alt="Hand-Brewed Coffee Workshop">
+          <div class="event-info">
+            <h4>Hand-Brewed Coffee Workshop</h4>
+            <p>Held twice a month; fee: NT$600 per person, including 100 g of coffee beans; maximum 6 participants per session; registration required.</p>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <img src="images/farmers-market.jpg" alt="Local Farmers Market under camphor tree">
+          <div class="event-info">
+            <h4>Local Farmers' Market</h4>
+            <p>Held on the first Saturday of every month, from 10:00 AM to 2:00 PM; located under the old camphor tree at the café entrance; participation fee and registration requirements: TBC.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 五、交通與營業時間（皆為示意資料） -->
+    <section id="location-hours">
+      <span class="section-tag">VISIT US</span>
+      <h2>五、交通與營業時間（皆為示意資料）</h2>
+      
+      <div class="location-card">
+        <img src="images/storefront.jpg" alt="MOSSÉ Matcha Storefront" class="storefront-img">
+        <ul class="info-list">
+          <li><strong>Address:</strong> No. 100, Shiyi Road (Demo Road), Xitun District, Taichung City, Taiwan.</li>
+          <li><strong>Phone:</strong> 04-0000-0000</li>
+          <li><strong>Instagram:</strong> @mossé_matcha_demo</li>
+          <li><strong>Opening Hours:</strong> Tuesday–Sunday, 10:00 AM–7:00 PM; closed on Mondays.</li>
+          <li><strong>Transportation:</strong> Approximately a 5-minute walk from the nearest bus stop. No dedicated parking lot is available, so public transportation is recommended.</li>
+        </ul>
+      </div>
+
+      <div class="map-container">
+        <div class="map-placeholder" aria-label="Map Placeholder">
+          <div class="map-placeholder-content">
+            <span class="map-icon">📍</span>
+            <p><strong>Google Maps Placeholder</strong></p>
+            <p>No. 100, Shiyi Road (Demo Road), Xitun District, Taichung City, Taiwan.</p>
+            <small>(Live map embed will activate once official address is confirmed)</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 六、常見問題 -->
+    <section id="faq">
+      <span class="section-tag">HELP & FAQ</span>
+      <h2>六、常見問題</h2>
+      <div class="faq-notice">
+        <p><strong>相關規定：</strong>平日可電話訂位，週末現場候位不接受預約；可刷卡與行動支付。</p>
+      </div>
+      
+      <div class="faq-list">
+        <details>
+          <summary><span class="q-title">Q: Can I make a reservation?</span><span class="toggle-icon">+</span></summary>
+          <p>A: Weekday reservations are available by phone. On Saturdays and Sundays, seating is first-come, first-served, and reservations are not accepted.</p>
+        </details>
+
+        <details>
+          <summary><span class="q-title">Q: Do you offer vegetarian options or provide allergy information?</span><span class="toggle-icon">+</span></summary>
+          <p>A: Our local waffles can be adjusted for ovo-lacto vegetarians. Our chiffon cake contains eggs. Other allergen information is TBC.</p>
+        </details>
+
+        <details>
+          <summary><span class="q-title">Q: Can I bring my pet?</span><span class="toggle-icon">+</span></summary>
+          <p>A: Yes, pets are welcome in our outdoor shaded seating area only. Pets are not allowed indoors.</p>
+        </details>
+
+        <details>
+          <summary><span class="q-title">Q: What payment methods do you accept?</span><span class="toggle-icon">+</span></summary>
+          <p>A: We accept credit cards and mobile payments.</p>
+        </details>
+
+        <details>
+          <summary><span class="q-title">Q: Do you have Wi-Fi and power outlets?</span><span class="toggle-icon">+</span></summary>
+          <p>A: Yes, free Wi-Fi and power outlets are available for dine-in customers.</p>
+        </details>
+
+        <details>
+          <summary><span class="q-title">Q: How long can I stay at the café?</span><span class="toggle-icon">+</span></summary>
+          <p>A: There is no time limit on weekdays. On Saturdays and Sundays, each group may stay for a maximum of two hours.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <footer>
+    <p class="footer-logo">MOSSÉ MATCHA</p>
+    <p>Find your own little corner in the aroma of matcha.</p>
+    <p class="copyright">&copy; 2026 MOSSÉ Matcha. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
